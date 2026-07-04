@@ -53,9 +53,9 @@ window.SITE_CONFIG = {
 
   /* ── 3. IDENTITY (the top of the home page) ─────────────────────────────── */
   name:     "Sri Saravanan R",
-  tagline:  "machine learning researcher",
+  tagline:  "Machine Learning Researcher",
   // the small line of technical metadata under your name (add/remove freely):
-  heroMeta: ["iit madras", "m.s. by research", "deep learning theory"],
+  heroMeta: ["Deep Learning Theory", "Agents"],
 
   /* ── 4. NAVIGATION (the links at the very top) ───────────────────────────
      "projects" and "blog" pages already exist as placeholders. Leave them.    */
@@ -69,16 +69,16 @@ window.SITE_CONFIG = {
      Replace the placeholder URLs with your own. Remove any line you don't
      want by deleting the whole { ... }, line.                                 */
   socials: [
-    { label: "research profile", href: "https://REPLACE-with-your-research-profile.com" },
-    { label: "github",           href: "https://github.com/infiniteFlow-11" },
-    { label: "linkedin",         href: "https://linkedin.com/in/REPLACE-your-handle" },
-    { label: "email",            href: "mailto:REPLACE@example.com" },
+    { label: "research profile", href: "https://openreview.net/profile?id=%7ESri_Saravanan_R1" },
+    { label: "github",           href: "https://github.com/rsrisaravanan" },
+    { label: "linkedin",         href: "https://www.linkedin.com/in/sri-saravanan-11085512b/" },
+    { label: "email",            href: "mailto:cs23s011@cse.iitm.ac.in" },
   ],
 
   /* ── 6. ABOUT ────────────────────────────────────────────────────────────
      Each string in the list is one paragraph.                                 */
   about: {
-    label: "about",
+    label: "About",
     paragraphs: [
       "I'm an M.S. (by Research) student in Computer Science at IIT Madras, specialising in AI. I work on the theory of feature learning in neural networks with Dr. Harish G. Ramaswamy.",
       "My work asks how networks build their internal representations — and uses that lens to make sense of what happens when we prune, distil, and fine-tune them. Alongside the theory, I like implementing models from first principles, so I understand them end to end.",
@@ -89,11 +89,11 @@ window.SITE_CONFIG = {
   /* ── 7. RESEARCH ─────────────────────────────────────────────────────────
      Add another research entry by copying a { ... } block.                    */
   research: {
-    label: "research",
+    label: "Research",
     items: [
       {
         title: "Feature Learning in Neural Networks",
-        meta:  "advisor · dr. harish g. ramaswamy · iit madras · 2023 — present",
+        meta:  "Advisor · Dr. Harish G. Ramaswamy · IIT Madras · 2023 — 2026",
         points: [
           "Derived a theoretical framework for feature learning in the Deep Linearly Gated Network (DLGN), with a path to extend the analysis to ReLU networks.",
           "Studying how pruning, knowledge distillation, and fine-tuning reshape a network's learned features, viewed through the same framework.",
@@ -102,49 +102,49 @@ window.SITE_CONFIG = {
     ],
   },
 
-  /* ── 8. EXPERIENCE ───────────────────────────────────────────────────────  */
-  experience: {
-    label: "experience",
-    items: [
-      {
-        role:   "Associate Technical Consultant",
-        org:    "Oracle Financial Services Software",
-        period: "oct 2020 — aug 2022",
-        points: [
-          "Gathered requirements directly from customers, ran feasibility analysis, and built features for the Oracle Banking Payments module.",
-          "Authored functional and design specification documents across projects.",
-          "Led a team of four on the FLEXCUBE 12.2 → 14.5 upgrade for a U.K. bank.",
-        ],
-      },
-    ],
-  },
+  // /* ── 8. EXPERIENCE ───────────────────────────────────────────────────────  */
+  // experience: {
+  //   label: "experience",
+  //   items: [
+  //     {
+  //       role:   "Associate Technical Consultant",
+  //       org:    "Oracle Financial Services Software",
+  //       period: "oct 2020 — aug 2022",
+  //       points: [
+  //         "Gathered requirements directly from customers, ran feasibility analysis, and built features for the Oracle Banking Payments module.",
+  //         "Authored functional and design specification documents across projects.",
+  //         "Led a team of four on the FLEXCUBE 12.2 → 14.5 upgrade for a U.K. bank.",
+  //       ],
+  //     },
+  //   ],
+  // },
 
   /* ── 9. EDUCATION ────────────────────────────────────────────────────────  */
   education: {
-    label: "education",
+    label: "Education",
     items: [
       {
-        degree: "M.S. (by Research), Computer Science — AI",
+        degree: "M.S. (by Research), Computer Science",
         org:    "Indian Institute of Technology Madras",
-        meta:   "2023 — 2026 · cgpa 9.0 / 10",
+        meta:   "2023 — 2026",
       },
       {
         degree: "B.E. Mechanical Engineering",
         org:    "Coimbatore Institute of Technology",
-        meta:   "2016 — 2020 · cgpa 8.92 / 10",
+        meta:   "2016 — 2020",
       },
     ],
   },
 
-  /* ── 10. SKILLS ──────────────────────────────────────────────────────────  */
-  skills: {
-    label: "skills",
-    groups: [
-      { name: "languages & libraries", items: ["Python", "PyTorch", "NumPy", "Pandas", "Matplotlib", "scikit-learn", "SQL"] },
-      { name: "tools & frameworks",    items: ["Git", "Docker", "Weights & Biases", "LangChain"] },
-      { name: "coursework",            items: ["Pattern Recognition & ML", "NLP", "Deep Learning", "Linear Algebra & Random Processes", "Advanced Data Structures & Algorithms"] },
-    ],
-  },
+  // /* ── 10. SKILLS ──────────────────────────────────────────────────────────  */
+  // skills: {
+  //   label: "skills",
+  //   groups: [
+  //     { name: "languages & libraries", items: ["Python", "PyTorch", "NumPy", "Pandas", "Matplotlib", "scikit-learn", "SQL"] },
+  //     { name: "tools & frameworks",    items: ["Git", "Docker", "Weights & Biases", "LangChain"] },
+  //     { name: "coursework",            items: ["Pattern Recognition & ML", "NLP", "Deep Learning", "Linear Algebra & Random Processes", "Advanced Data Structures & Algorithms"] },
+  //   ],
+  // },
 
   /* ── 11. FOOTER ──────────────────────────────────────────────────────────  */
   footer: "© 2026 Sri Saravanan R",
